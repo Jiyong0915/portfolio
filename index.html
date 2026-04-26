@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiyong | Full-Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="light-theme">
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">PORTFOLIO<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="fade-in">Hi, I'm <span class="highlight">Jiyong</span></h1>
+                    <p class="fade-in delay-1">A passionate frontend developer who loves to swim, ski, and play games.</p>
+                    <div class="hero-btns fade-in delay-2">
+                        <a href="#projects" class="btn primary">View My Work</a>
+                        <a href="#contact" class="btn secondary">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text scroll-reveal">
+                        <p>I am a software engineer who loves exploring new technologies. When I'm not coding, you can find me at the pool swimming, on the slopes skiing, or immersed in video games.</p>
+                        <p>My goal is to always build products that provide pixel-perfect, performant experiences while bringing a bit of my adventurous spirit to every project.</p>
+                    </div>
+                    <div class="about-stats scroll-reveal">
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1: Tetris -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-img">
+                            <div class="img-placeholder">Tetris Game</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Classic Tetris</h3>
+                            <p>A fully functional Tetris game built from scratch using Vanilla JavaScript and HTML5 Canvas.</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>HTML5 Canvas</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/jiyong/tetris"><i class="fab fa-github"></i></a>
+                                <a href="tetris.html"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2: Space Invaders -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-img">
+                            <div class="img-placeholder">Space Invaders</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Space Invaders</h3>
+                            <p>A retro-style arcade game built with HTML5 Canvas and JavaScript, featuring smooth animations and classic gameplay.</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>HTML5 Canvas</span>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/jiyong/space-invaders"><i class="fab fa-github"></i></a>
+                                <a href="spaceinvaders.html"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category scroll-reveal">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li>HTML5 / CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>React / Next.js</li>
+                            <li>TypeScript</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category scroll-reveal">
+                        <h3>Backend</h3>
+                        <ul>
+                            <li>Node.js / Express</li>
+                            <li>Python / FastAPI</li>
+                            <li>PostgreSQL / MongoDB</li>
+                            <li>REST APIs</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category scroll-reveal">
+                        <h3>Tools</h3>
+                        <ul>
+                            <li>Git / GitHub</li>
+                            <li>Docker</li>
+                            <li>AWS / Vercel</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content scroll-reveal">
+                    <p>I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                    <a href="mailto:jiyong@example.com" class="btn primary">Say Hello</a>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Jiyong. Built with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+y>
+</html>
